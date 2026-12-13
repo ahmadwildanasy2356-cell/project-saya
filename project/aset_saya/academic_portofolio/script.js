@@ -1053,9 +1053,9 @@
             imageSrc: 'assets/certificates/certificate-akademi-tajwid-II.png'
         },
         {
-            name: 'Akademi Tajwid II - ASAS',
+            name: 'Daurah Shalat bagi Orang yang Sakit ',
             issuer: 'ASAS',
-            imageSrc: 'assets/certificates/certificate-akademi-tajwid-II.png'
+            imageSrc: 'assets/certificates/certificate-daurah-shalat-orang-sakit.png'
         },
         {
             name: 'Akademi Tajwid II - ASAS',
