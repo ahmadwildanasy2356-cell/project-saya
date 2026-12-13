@@ -1063,9 +1063,9 @@
             imageSrc: 'assets/certificates/certificate-daurah-keutamaan-shalat.png'
         },
         {
-            name: 'Akademi Tajwid II - ASAS',
+            name: 'Daurah Apa yang Kamu Tahu Tentang Keutamaan Shalat',
             issuer: 'ASAS',
-            imageSrc: 'assets/certificates/certificate-akademi-tajwid-II.png'
+            imageSrc: 'assets/certificates/certificate-daurah-kamu-tahu-keutamaan-shalat.png'
         },
     ];
 
