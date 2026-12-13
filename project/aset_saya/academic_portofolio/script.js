@@ -1054,17 +1054,17 @@
         },
         {
             name: 'Daurah Shalat bagi Orang yang Sakit ',
-            issuer: 'ASAS',
+            issuer: 'Daurah',
             imageSrc: 'assets/certificates/certificate-daurah-shalat-orang-sakit.png'
         },
         {
             name: 'Daurah Keutamaan Shalat',
-            issuer: 'ASAS',
+            issuer: 'Daurah',
             imageSrc: 'assets/certificates/certificate-daurah-keutamaan-shalat.png'
         },
         {
             name: 'Daurah Apa yang Kamu Tahu Tentang Keutamaan Shalat',
-            issuer: 'ASAS',
+            issuer: 'Daurah',
             imageSrc: 'assets/certificates/certificate-daurah-kamu-tahu-keutamaan-shalat.png'
         },
     ];
